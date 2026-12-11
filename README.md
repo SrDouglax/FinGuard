@@ -1,6 +1,6 @@
 # FinGuard AI — Clara (Agente Financeiro com Gemini + Firebase)
 
-> Projeto desenvolvido durante um hackathon no DevFest.
+> Projeto desenvolvido durante um hackathon no DevFest 2026 Recife, em 90m.
 
 Agente de IA funcional construído com **`google-genai` (Gemini)** que resolve um problema real do dia a dia: **controle financeiro pessoal/MEI, prevenção de estouro de orçamento e alertas de vencimento de contas**, sem planilhas manuais.
 
